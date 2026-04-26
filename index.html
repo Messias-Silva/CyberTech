@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Basic Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <!-- Filled Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+    <!-- Brand Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+
+    <link href="fontawesome-free-7.2.0-web/css/all.css" rel="stylesheet">
+    <!-- <link href="fontawesome/css/brands.css" rel="stylesheet">
+    <link href="fontawesome/css/solid.css" rel="stylesheet"> -->
+
+    <title>Loja Online</title>
+</head>
+<body>
+    <div class="layout">
+        <div class="header">
+            <p>5% de desconto em todos os produtos!</p>
+        </div>
+        <div class="overlay">
+            <aside class="sideBar" id="teste">
+                <div class="box-aside">
+                    <h3 class="aside-title">Categorias </h3>
+                    <a href="#" class="btn-toggle" id="fechar"><i class="bx bx-cross-circle"></i></a>
+                </div>
+                <div class="menu-aside">
+                    <a href="#" class="dropdown" id="drop-toggle">
+                        <i class="bx bx-monitor"></i> Monitores <i class="bx bx-caret-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#" class="drop-link link" data-page="">Monitor 1</a>
+                        <a href="#" class="drop-link link" data-page="">Monitor 2</a>
+                        <a href="#" class="drop-link link" data-page="">Monitor 3</a>
+                    </div>
+                    <a href="#" class="aside-link link" data-page="computadores"><i class="bx bx-desktop"></i> Computadores</a>
+                    <a href="#" class="aside-link link" data-page="notebooks"><i class="bx bx-laptop"></i> Notebooks</a>
+                    <a href="#" class="aside-link link" data-page="gamer"><i class="bx bx-game"></i> Gamer</a>
+                    <a href="#" class="aside-link link" data-page="acessorios"><i class="bx bx-keyboard"></i> Acessorios</a>
+                    <a href="#" class="aside-link link" data-page="tablets"><i class="bx bx-devices"></i> Tablets</a>
+                    <a href="#" class="aside-link link" data-page="smartphones"><i class="bx bx-mobile-back"></i> Smartphones</a>
+                </div>
+            </aside>
+        </div>
+
+        <div id="loginModal" class="modal-login">
+            <div class="login-box">
+                <span class="close-login">&times;</span>
+                <i class="fa-solid fa-user"></i>
+                <!-- <h2 class="login-title">CyberTech</h2> -->
+                <p class="sub-Title">Login</p>
+                <form action="" class="form-login">
+                    <!-- <fieldset> -->
+                        <!-- <legend>Login</legend> -->
+                        <input type="email" placeholder="E-mail" value="E-mail">
+                        <input type="password" placeholder="Senha" value="Paaword">
+                        <div class="check">
+                            <input type="checkbox"> Aceito os termos e condiçoes
+                            <input type="checkbox"> salvar senha
+                        </div>
+                        <button type="submit" class="btn-cyber">Entrar  <i class="fa-solid fa-arrow-right-to-bracket"></i></button>
+                        <hr>
+                        <a href="#">Cadastre-se</a>
+                    <!-- </fieldset> -->
+                </form>
+            </div>
+        </div>
+
+        <main>
+            <!-- <section> -->
+              <nav class="navbar"> 
+                <div class="box-form">
+                    <div class="box-logo">
+                        <h1 class="logo">
+                            CyberTech
+                        </h1>
+                        <span>Informantica</span>
+                    </div>
+                    
+                    <form action="">
+                        <input class="search" type="search" placeholder="Pesquisar..."> 
+                        <button class="btn-submit" type="submit">
+                            <i class="bx bx-search-big"></i> Pesquisar
+                        </button>
+                    </form>
+
+                    <ul class="box-links">
+                        <li class="box-item"><a class="link-box link" href="#" data-page="home.html"><i class="bx bx-home"></i></a></li>
+                        <li class="box-item"><a class="link-box link" href="#" data-page="carrinho"><i class="bx bx-cart"></i></a></li>
+                        <li class="box-item"><a class="link-box" href="#" id="btn-login-open"><i class="bx bx-user"></i></a></li>
+                    </ul>
+                </div>
+                
+                    <div class="navbar-menu">
+                        <button class="btn-toggle" id="abrir">
+                            <i class="bx bx-menu-closer"></i>
+                        </button>
+                        <ul class="nav-menu">
+                            <li class="nav-item"><a href="#" class="nav-link link" data-page="monitor.html">Monitores</a></li>
+                            <li class="nav-item"><a href="#" class="nav-link link" data-page="computadores.html">Computadores</a></li>
+                            <li class="nav-item"><a href="#" class="nav-link link" data-page="notebooks.html">Notebooks</a></li>
+                            <li class="nav-item"><a href="#" class="nav-link link" data-page="gamer.html">Gamer</a></li>
+                            <li class="nav-item"><a href="#" class="nav-link link" data-page="acessorios.html">Acessorios</a></li>
+                            <li class="nav-item"><a href="#" class="nav-link link" data-page="tablets.html">Tablets</a></li>
+                            <li class="nav-item"><a href="#" class="nav-link link" data-page="smartphones.html">Smartphones</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                
+                <div class="content" id="content">
+                    <!-- <h1 class="title">Bem Vindo</h1>
+                    <p>Este é um teste de site resnposivo com css grid</p> -->
+                </div>
+            <!-- </section> -->
+        </main>
+    <footer>
+        <div class="footer-row">
+            <div class="footer-card">
+                <a href="#">Sobre a CyberTech</a>
+                <a href="#">Produtos e Serviços</a>
+                <a href="#">Como Comprar</a>
+                <a href="#">Pagamento</a>
+                <a href="#">Envio e Entregas</a>
+                <a href="#">Portfólio</a>
+                <a href="#">CyberTech Distribuidora</a>
+                <a href="#">Contato</a>
+            </div>
+            <div class="footer-card">
+                <p><i class="fa-solid fa-phone"></i> (00) 0 0000 00 00 </p>
+                <p><i class="fa-solid fa-phone"></i> (88) 8 8888 88 88</p>
+                <p><i class="fa-brands fa-whatsapp"></i> (00) 0 0000 00 00 </p>
+                <div class="email">
+                    <p><i class="fa-solid fa-envelope"></i> cybertech@email.com</p>
+                </div>
+                <div class="rede-social">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-card">
+                <p><i class="fa-regular fa-clock"></i> Segunda à sexta-feira das 8:00 às 12:00 e das 13:30 às 18:00.</p>
+                <div class="localizacao">
+                    <i class="bx bx-location"></i> CyberTech
+                </div>
+            </div>
+            <div class="footer-card">
+                <!-- ??? -->
+            </div>
+        </div>
+        <div class="copy">
+            <p>Todos os direitos resevados | 2026</p>
+        </div>
+    </footer>
+</div>
+
+
+
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
